@@ -1,0 +1,23 @@
+.user-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  max-width: 90%;
+  width: 250px;
+  text-align: center;
+  margin: 20px auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.user-card h3 { margin: 0; color: #333; font-size: 18px; }
+.user-card p { color: #555; font-size: 14px; }
+
+/* ✅ Mobile adjustments */
+@media (max-width: 500px) {
+  .user-card {
+    width: 100%;
+    padding: 15px;
+  }
+  .user-card h3 { font-size: 16px; }
+  .user-card p { font-size: 13px; }
+}
